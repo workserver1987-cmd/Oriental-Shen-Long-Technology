@@ -76,3 +76,4 @@ Reference example for the autolisp-writer skill. It totals the length of selecte
 (princ "\nTLEN loaded. Type TLEN to run.")
 (princ)
 ```
+`examples/TLEN.md` holds the routine `TLEN.lsp`, which totals the length of selected lines, arcs, circles, ellipses, splines and polylines, reports units and metres, and optionally places the total as text. Use it as the reference for style and structure.
