@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Write, review and debug AutoLISP routines for CAD drafting in construction and machine engineering: quantity takeoff, annotation, layer standards, batch plotting and fabrication helpers.",
   "author": {
-    "name": "ORIETAL SHEN LONG TECHNOLOGY "
+      "name": "ORIENTAL SHEN LONG TECHNOLOGY"
   },
   "license": "MIT",
   "keywords": ["autolisp", "lisp", "cad", "drafting", "construction", "mechanical", "automation"]
